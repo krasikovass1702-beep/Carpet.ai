@@ -1,0 +1,12 @@
+{
+  "name": "carpet-ai",
+  "version": "1.0.0",
+  "description": "AI server for Carpet",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
